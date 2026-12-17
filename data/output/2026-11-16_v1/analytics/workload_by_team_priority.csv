@@ -1,0 +1,28 @@
+team,priority,assigned_lead_count
+Account Management,P1,0
+Account Management,P2,46
+Account Management,P3,0
+Customer Success / Onboarding,P1,0
+Customer Success / Onboarding,P2,0
+Customer Success / Onboarding,P3,0
+Enterprise Sales,P1,0
+Enterprise Sales,P2,0
+Enterprise Sales,P3,0
+Inside Sales,P1,42
+Inside Sales,P2,34
+Inside Sales,P3,0
+Marketing Nurture,P1,0
+Marketing Nurture,P2,0
+Marketing Nurture,P3,63
+Reactivation,P1,0
+Reactivation,P2,32
+Reactivation,P3,0
+Renewals,P1,9
+Renewals,P2,0
+Renewals,P3,0
+Service,P1,7
+Service,P2,0
+Service,P3,0
+Win-back,P1,0
+Win-back,P2,7
+Win-back,P3,0

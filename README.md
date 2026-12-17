@@ -39,3 +39,23 @@ pytest -q
 ```
 
 Tests use the supplied raw data for integration checks and temporary directories for isolated database/output checks.
+
+## SQL analytics
+
+Run the five Part C analytics against the latest successful warehouse run:
+
+```powershell
+python analytics_runner.py
+```
+
+The runner writes results under `data/output/<business-date>_<rule-version>/analytics/`:
+
+- Lifecycle counts by stage.
+- Workload for every team and priority combination, including zero counts.
+- Customer lifetime value for customers with a renewal in the approved 90-day window.
+- SQL-or-better share by lead source, using each source's total leads as the denominator.
+- High-severity open-ticket customers ranked by lifetime value and canonical lead ID.
+
+Use `--db`, `--output-dir`, `--sql-dir`, or `--run-id` to select different project-relative inputs or a specific successful run.
+
+For submission and review, all five parameterized queries are also consolidated in `sql/analytics.sql`. The individual SQL files remain the runner's query sources.
