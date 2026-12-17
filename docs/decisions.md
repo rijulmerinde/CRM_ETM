@@ -190,6 +190,9 @@ These choices are **APPROVED FOR V1**:
 - Use full-refresh processing for each `business_date` and `rule_version` combination. A rerun of the same combination replaces its prior scoped outputs safely rather than duplicating records.
 - Preserve outputs for other business dates or rule versions.
 - Record run metadata and row counts for every source, cleaned entity, reject category, and operational queue.
+- Preserve row-count records for every run ID, including reruns of an existing business-date/rule-version scope; only entity and queue outputs are replaced for that scope.
+- Retain every non-rejected activity source row in `activities_clean`, including exact duplicates, and remove exact duplicate source rows only from the scoring input.
+- Generate required CSV outputs in a run-specific staging directory and publish the complete output directory atomically before marking the database run successful.
 - Do not implement incremental loading in v1.
 
 ## 10. Open questions and deferred decisions

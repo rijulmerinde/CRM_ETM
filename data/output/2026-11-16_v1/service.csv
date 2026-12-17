@@ -1,0 +1,8 @@
+run_id,business_date,rule_version,lead_id,lifecycle_stage,team,priority,classification_reason,routing_reason,clv,renewal_eligible,high_severity_open_ticket
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0037,Customer,Service,P1,Retained order; CLV $5000.00,High-severity open ticket,5000.0,0,1
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0118,Customer,Service,P1,Retained order; CLV $120000.00,High-severity open ticket,120000.0,0,1
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0123,Customer,Service,P1,Retained order; CLV $5000.00,High-severity open ticket,5000.0,1,1
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0133,Customer,Service,P1,Retained order; CLV $12000.00,High-severity open ticket,12000.0,0,1
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0139,Customer,Service,P1,Retained order; CLV $60000.00,High-severity open ticket,60000.0,1,1
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0175,Customer,Service,P1,Retained order; CLV $60000.00,High-severity open ticket,60000.0,1,1
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0228,Customer,Service,P1,Retained order; CLV $24000.00,High-severity open ticket,24000.0,0,1

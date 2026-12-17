@@ -1,0 +1,64 @@
+run_id,business_date,rule_version,lead_id,lifecycle_stage,team,priority,classification_reason,routing_reason,clv,renewal_eligible,high_severity_open_ticket
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0002,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0008,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0010,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0013,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0020,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0023,Lead,Marketing Nurture,P3,Engagement score 3,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0024,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0027,Lead,Marketing Nurture,P3,Engagement score 2,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0034,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0043,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0046,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0047,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0052,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0053,Lead,Marketing Nurture,P3,Engagement score 3,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0057,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0059,Lead,Marketing Nurture,P3,Engagement score 2,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0067,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0068,Lead,Marketing Nurture,P3,Engagement score 2,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0069,Lead,Marketing Nurture,P3,Engagement score 4,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0071,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0080,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0084,Lead,Marketing Nurture,P3,Engagement score 2,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0087,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0089,Lead,Marketing Nurture,P3,Engagement score 2,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0090,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0091,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0095,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0097,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0099,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0101,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0107,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0114,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0120,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0125,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0137,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0140,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0149,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0151,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0155,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0156,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0161,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0163,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0166,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0169,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0170,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0176,Lead,Marketing Nurture,P3,Engagement score 2,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0177,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0188,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0189,Lead,Marketing Nurture,P3,Engagement score 3,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0199,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0201,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0204,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0210,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0215,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0216,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0219,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0229,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0230,Disqualified,Marketing Nurture,P3,Source status is Disqualified,Disqualified suppression holding queue,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0231,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0232,Lead,Marketing Nurture,P3,Engagement score 1,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0235,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0238,Lead,Marketing Nurture,P3,Engagement score 0,Ordinary lead,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0239,Lead,Marketing Nurture,P3,Engagement score 3,Ordinary lead,0.0,0,0

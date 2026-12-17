@@ -1,0 +1,8 @@
+run_id,business_date,rule_version,lead_id,lifecycle_stage,team,priority,classification_reason,routing_reason,clv,renewal_eligible,high_severity_open_ticket
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0025,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0061,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0072,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0110,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0134,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0183,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
+d316c6e4710f4a56a0687ecfe96a653f,2026-11-16,v1,L0221,Lost,Win-back,P2,Source status is Lost,Lost lifecycle status,0.0,0,0
