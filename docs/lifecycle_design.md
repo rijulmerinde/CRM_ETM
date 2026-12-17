@@ -16,9 +16,9 @@ The original assignment data remains outside the solution repository. The pipeli
 
 ## 2. End-to-end execution sequence
 
-1. Create a run identity from the requested business date and rule version, and open a SQLite transaction for that scoped run.
-2. Extract all five CSV files as text, preserving source column names and source values.
-3. Validate required schemas and record source row counts.
+1. Extract all five CSV files as text, preserving source column names and source values.
+2. Validate required schemas and record source row counts. If file reading or schema validation fails, stop before creating a run record.
+3. Create the run identity from the requested business date and rule version, and open the scoped SQLite transaction.
 4. Parse dates, normalize emails, phones, statuses, countries, activity types, opportunity stages, ticket fields, and amounts without overwriting original values.
 5. Validate leads, identify canonical leads, and write the original-to-canonical lead mapping.
 6. Resolve every child record to its canonical parent before applying child-level validation.
@@ -28,8 +28,8 @@ The original assignment data remains outside the solution repository. The pipeli
 10. Classify each clean lead into exactly one lifecycle stage.
 11. Route each classified lead to exactly one team with one priority and one readable reason.
 12. Load classifications and operational queue rows, write one queue file per listed team category (empty where no v1 condition is active), and write the rejects file.
-13. Run row-count and uniqueness checks, SQL analytics, and automated tests before committing the run.
-14. Commit the transaction only when validation succeeds; otherwise roll back the scoped refresh and retain an error record in the run log if available.
+13. Run the pipeline's row-count, uniqueness, referential-integrity, and staged-output checks before committing the database changes. If validation fails, roll back the scoped refresh and record the failed run.
+14. Commit the database changes with the run status `publishing`, publish the staged CSV directory, and mark the run `successful` only after publication succeeds. If publication fails, mark the run `failed` and restore the previous output directory where applicable; the already-committed database changes are not rolled back. SQL analytics and the automated Pytest suite are separate post-run verification commands.
 
 ## 3. Extraction and normalization
 

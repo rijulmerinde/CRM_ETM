@@ -40,6 +40,10 @@ pytest -q
 
 Tests use the supplied raw data for integration checks and temporary directories for isolated database/output checks.
 
+## Operations and quality
+
+Operational procedures, run monitoring, failure handling, rule versioning, implemented capabilities, and test coverage are documented in [docs/operations.md](docs/operations.md).
+
 ## SQL analytics
 
 Run the five Part C analytics against the latest successful warehouse run:
