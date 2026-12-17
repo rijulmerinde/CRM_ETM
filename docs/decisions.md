@@ -177,6 +177,14 @@ The renewal window provides practical advance-planning time. Total retained orde
 
 Versioned rules and preserved outputs make classifications reproducible and show which rules produced each result.
 
+## Assumptions requiring business confirmation
+
+The following assumptions are approved for the current v1 implementation. The questions document what should be confirmed before changing the rules.
+
+- **Amounts are treated as USD.** V1 parses order and opportunity amounts without currency conversion. **Business question:** Are all source amounts actually USD, or should a future version support currency codes and exchange-rate conversion?
+- **A `meeting` activity is a direct SQL trigger.** V1 treats a meeting as a direct SQL signal because the activity type is present, without assuming whether it was booked, completed, or successful. **Business question:** Should only booked or completed meetings trigger SQL, and should meeting outcome affect qualification?
+- **Pending tickets are not open.** V1 treats `Open`, `In Progress`, and `Escalated` as open, while `Pending` is not open. **Business question:** Should Pending tickets count as unresolved for Service routing, and under what operational condition?
+
 ## 9. Technical choices
 
 These choices are **APPROVED FOR V1**:

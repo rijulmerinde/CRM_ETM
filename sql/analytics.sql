@@ -14,6 +14,15 @@ WHERE run_id = :run_id
 GROUP BY lifecycle_stage
 ORDER BY lifecycle_stage;
 
+-- Result from data/output/2026-11-16_v1/analytics/leads_per_lifecycle_stage.csv
+-- lifecycle_stage,lead_count
+-- Customer,62
+-- Disqualified,11
+-- Lead,84
+-- Lost,7
+-- MQL,34
+-- SQL,42
+
 
 -- 2. Workload by team and priority: all supported combinations, including zeroes.
 
@@ -46,6 +55,36 @@ LEFT JOIN work_queue
    AND work_queue.rule_version = :rule_version
 GROUP BY teams.team, priorities.priority
 ORDER BY teams.team, priorities.priority;
+
+-- Result from data/output/2026-11-16_v1/analytics/workload_by_team_priority.csv
+-- team,priority,assigned_lead_count
+-- Account Management,P1,0
+-- Account Management,P2,46
+-- Account Management,P3,0
+-- Customer Success / Onboarding,P1,0
+-- Customer Success / Onboarding,P2,0
+-- Customer Success / Onboarding,P3,0
+-- Enterprise Sales,P1,0
+-- Enterprise Sales,P2,0
+-- Enterprise Sales,P3,0
+-- Inside Sales,P1,42
+-- Inside Sales,P2,34
+-- Inside Sales,P3,0
+-- Marketing Nurture,P1,0
+-- Marketing Nurture,P2,0
+-- Marketing Nurture,P3,63
+-- Reactivation,P1,0
+-- Reactivation,P2,32
+-- Reactivation,P3,0
+-- Renewals,P1,9
+-- Renewals,P2,0
+-- Renewals,P3,0
+-- Service,P1,7
+-- Service,P2,0
+-- Service,P3,0
+-- Win-back,P1,0
+-- Win-back,P2,7
+-- Win-back,P3,0
 
 
 -- 3. Customer CLV in the renewal window: renewal eligibility uses one order,
@@ -88,6 +127,21 @@ WHERE classifications.lifecycle_stage = 'Customer'
   AND classifications.rule_version = :rule_version
 ORDER BY customer_value.customer_lifetime_value DESC, canonical_lead_id;
 
+-- Result from data/output/2026-11-16_v1/analytics/customer_clv_in_renewal_window.csv
+-- canonical_lead_id,customer_lifetime_value,renewal_order_count
+-- L0019,120000.0,1
+-- L0021,60000.0,1
+-- L0031,60000.0,1
+-- L0139,60000.0,1
+-- L0175,60000.0,1
+-- L0093,12000.0,1
+-- L0121,12000.0,1
+-- L0138,12000.0,1
+-- L0212,12000.0,1
+-- L0066,5000.0,1
+-- L0123,5000.0,1
+-- L0174,5000.0,1
+
 
 -- 4. SQL-or-better share by source: SQL and Customer are the numerator;
 -- all clean canonical leads from the source are the denominator.
@@ -117,6 +171,16 @@ WHERE leads.run_id = :run_id
   AND leads.rule_version = :rule_version
 GROUP BY leads.source
 ORDER BY sql_or_better_percentage DESC, leads.source;
+
+-- Result from data/output/2026-11-16_v1/analytics/sql_or_better_share_by_source.csv
+-- source,total_lead_count,sql_or_better_lead_count,sql_or_better_percentage
+-- Paid Search,34,18,52.94
+-- Website,40,19,47.5
+-- Referral,34,16,47.06
+-- Trade Show,30,14,46.67
+-- Webinar,34,13,38.24
+-- Outbound,32,12,37.5
+-- Partner,36,12,33.33
 
 
 -- 5. High-severity open tickets by CLV: qualifying customers are ranked by
@@ -162,3 +226,13 @@ WHERE classifications.lifecycle_stage = 'Customer'
   AND classifications.business_date = :business_date
   AND classifications.rule_version = :rule_version
 ORDER BY clv_rank;
+
+-- Result from data/output/2026-11-16_v1/analytics/high_severity_open_tickets_by_clv.csv
+-- canonical_lead_id,customer_lifetime_value,qualifying_ticket_count,clv_rank
+-- L0118,120000.0,1,1
+-- L0139,60000.0,1,2
+-- L0175,60000.0,1,3
+-- L0228,24000.0,1,4
+-- L0133,12000.0,1,5
+-- L0037,5000.0,1,6
+-- L0123,5000.0,1,7
